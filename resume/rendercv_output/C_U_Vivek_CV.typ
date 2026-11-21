@@ -6,7 +6,7 @@
   name: "C U Vivek",
   title: "C U Vivek - CV",
   footer: context { [#emph[C U Vivek -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in Oct 2026] ],
+  top-note: [ #emph[Last updated in Nov 2026] ],
   locale-catalog-language: "en",
   text-direction: ltr,
   page-size: "us-letter",
@@ -80,8 +80,8 @@
   entries-highlights-space-between-bullet-and-text: 0.5em,
   date: datetime(
     year: 2026,
-    month: 10,
-    day: 20,
+    month: 11,
+    day: 21,
   ),
 )
 
@@ -107,7 +107,7 @@ Senior Performance Engineer with over 10 years of experience architecting Non-Fu
   [
     #strong[American Express], Senior Performance Engineer - Senior Engineer II
 
-    - Architected and deployed an internal AI Performance Agent using #strong[LangGraph], Vector Databases, and Ollama\/Open-Source LLMs to automate performance test execution, multi-dimensional telemetry analysis, and conversational RAG diagnostics of historical defect patterns.
+    - Architected and deployed an internal #strong[AI Performance Agent] using #strong[LangGraph], Vector Databases, and Ollama\/Open-Source LLMs to automate performance test execution, multi-dimensional telemetry analysis, and conversational RAG diagnostics of historical defect patterns.
 
     - Spearheaded enterprise scalability and fault-tolerance initiatives for high-throughput payment authorization services.
 
@@ -131,7 +131,7 @@ Senior Performance Engineer with over 10 years of experience architecting Non-Fu
 
     
 
-    5 years 5 months
+    5 years 6 months
 
   ],
 )

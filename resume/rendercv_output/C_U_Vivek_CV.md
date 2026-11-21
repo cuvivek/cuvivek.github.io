@@ -19,9 +19,9 @@ June 2021 – present
 
 
 
-5 years 5 months
+5 years 6 months
 
-- Architected and deployed an internal AI Performance Agent using **LangGraph**, Vector Databases, and Ollama/Open-Source LLMs to automate performance test execution, multi-dimensional telemetry analysis, and conversational RAG diagnostics of historical defect patterns.
+- Architected and deployed an internal **AI Performance Agent** using **LangGraph**, Vector Databases, and Ollama/Open-Source LLMs to automate performance test execution, multi-dimensional telemetry analysis, and conversational RAG diagnostics of historical defect patterns.
 
 - Spearheaded enterprise scalability and fault-tolerance initiatives for high-throughput payment authorization services.
 

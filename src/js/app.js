@@ -40,6 +40,32 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  // Dynamic Tenure Calculation for Current Roles
+  function formatTenure(startDateStr) {
+    var parts = startDateStr.split("-");
+    if (parts.length !== 2) return "";
+    var startYear = parseInt(parts[0], 10);
+    var startMonth = parseInt(parts[1], 10) - 1;
+    var now = new Date();
+    var totalMonths = (now.getFullYear() - startYear) * 12 + (now.getMonth() - startMonth) + 1;
+    if (totalMonths <= 0) return "";
+    var years = Math.floor(totalMonths / 12);
+    var months = totalMonths % 12;
+    var out = [];
+    if (years > 0) out.push(years + (years === 1 ? " yr" : " yrs"));
+    if (months > 0) out.push(months + (months === 1 ? " mo" : " mos"));
+    return out.join(" ");
+  }
+
+  var dynamicDurations = document.querySelectorAll("[data-start-date]");
+  for (var i = 0; i < dynamicDurations.length; i++) {
+    var el = dynamicDurations[i];
+    var tenure = formatTenure(el.getAttribute("data-start-date"));
+    if (tenure) {
+      el.textContent = el.textContent.split("·")[0].trim() + " · " + tenure;
+    }
+  }
+
   // Smooth Scroll
   if (typeof SweetScroll !== 'undefined') {
     new SweetScroll({
